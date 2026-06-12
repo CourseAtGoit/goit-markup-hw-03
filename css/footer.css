@@ -1,8 +1,11 @@
 .footer {
   background-color: #2e2f42;
+  padding: 100px 0;
 }
 
-.logo-footer .logo-part {
+.footer-logo {
+  display: inline-block;
+  margin-bottom: 16px;
   color: #f4f4fd;
 }
 
@@ -10,4 +13,5 @@
   line-height: 1.5;
   letter-spacing: 0.02em;
   color: #f4f4fd;
+  max-width: 264px;
 }

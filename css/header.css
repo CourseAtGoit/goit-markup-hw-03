@@ -1,3 +1,12 @@
+.header {
+  border-bottom: 1px solid #e7e9fc;
+}
+
+.header-container {
+  display: flex;
+  align-items: center;
+}
+
 .logo {
   font-family: 'Raleway', sans-serif;
   font-weight: 700;
@@ -5,11 +14,21 @@
   line-height: 1.33333;
   letter-spacing: 0.03em;
   text-transform: uppercase;
+  color: #2e2f42;
+}
+
+.header-logo {
+  padding: 24px 0;
+  margin-right: 76px;
+}
+
+.logo-part {
   color: #4d5ae5;
 }
 
-.header-logo .logo-part {
-  color: #2e2f42;
+.nav-list {
+  display: flex;
+  gap: 40px;
 }
 
 .nav-link {
@@ -18,16 +37,26 @@
   line-height: 1.5;
   letter-spacing: 0.02em;
   color: #2e2f42;
+  padding: 24px 0;
 }
 
 .address {
   font-style: normal;
+  margin-left: auto;
+}
+
+.address-list {
+  display: flex;
+  gap: 0 40px;
+  justify-content: flex-end;
+  flex-wrap: wrap;
 }
 
 .address-link {
   line-height: 1.5;
   letter-spacing: 0.02em;
   color: #434455;
+  padding: 24px 0;
 }
 
 .nav-link:hover,
